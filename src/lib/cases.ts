@@ -36,7 +36,7 @@ export type CaseStudy = {
 };
 
 export const nauticaDesktopPreviewWidths = [480, 750, 1080] as const;
-export const nauticaLiveUrl = "https://nautica.srv1113578.stayx.cloud/";
+export const nauticaLiveUrl = "https://nauticaengenharia.vercuno.com.br/";
 
 // O ano indica quando o projeto foi registrado em código ou em capturas verificáveis.
 export const cases: readonly CaseStudy[] = [
@@ -82,7 +82,7 @@ export const cases: readonly CaseStudy[] = [
     sector: "Psicologia clínica",
     projectType: "site-institucional",
     year: 2026,
-    liveUrl: "https://caio.srv1113578.stayx.cloud/",
+    liveUrl: "https://caiopsicologia.vercuno.com.br/",
     summary: "Site institucional com informações sobre atendimento psicológico online e agendamento pelo WhatsApp.",
     // TODO: confirmar com Rafael o desafio original do projeto.
     challenge: "Apresentar o profissional e explicar como funciona o atendimento online antes do primeiro contato.",
@@ -120,7 +120,7 @@ export const cases: readonly CaseStudy[] = [
     sector: "Fotografia",
     projectType: "site-institucional",
     year: 2026,
-    liveUrl: "https://fotografia.srv1113578.stayx.cloud/",
+    liveUrl: "https://suzzyfotografia.vercuno.com.br/",
     summary: "Site de estúdio fotográfico em Guarulhos com galeria de ensaios e agendamento pelo WhatsApp.",
     // TODO: confirmar com Rafael o desafio original do projeto.
     challenge: "Reunir os ensaios, as informações do estúdio e o contato para agendar sessões de gestantes, bebês e famílias.",
@@ -158,7 +158,7 @@ export const cases: readonly CaseStudy[] = [
     sector: "Floricultura",
     projectType: "site-catalogo",
     year: 2026,
-    liveUrl: "https://marly.srv1113578.stayx.cloud/",
+    liveUrl: "https://marlycestas.vercuno.com.br/",
     summary: "Catálogo de buquês, cestas e presentes em Recife, com busca por produto e pedidos pelo WhatsApp.",
     challenge: "Facilitar a escolha de um presente com fotos e preços e levar o cliente direto ao pedido.",
     scope: ["Catálogo de produtos", "Pedidos pelo WhatsApp", "Interface responsiva"],
@@ -194,7 +194,7 @@ export const cases: readonly CaseStudy[] = [
     sector: "Atendimento comercial",
     projectType: "sistema-web",
     year: 2026,
-    liveUrl: "https://zelo.srv1113578.stayx.cloud/",
+    liveUrl: "https://zelo.vercuno.com.br/",
     repositoryUrl: "https://github.com/RafaelADSdev/Zelo",
     summary: "Painel de atendimento pelo WhatsApp com catálogo, assistente de IA e revisão de campanhas.",
     challenge: "Reunir as conversas, os materiais e as regras de atendimento em um painel com controle para a equipe.",
@@ -230,7 +230,7 @@ export const cases: readonly CaseStudy[] = [
     sector: "Gestão financeira",
     projectType: "sistema-web",
     year: 2026,
-    liveUrl: "https://prumo.srv1113578.stayx.cloud/",
+    liveUrl: "https://prumo.vercuno.com.br/",
     repositoryUrl: "https://github.com/RafaelADSdev/prumo",
     summary: "Sistema financeiro para acompanhar recebimentos, pagamentos, serviços e despesas recorrentes.",
     challenge: "Organizar os compromissos financeiros e acompanhar o que entrou, o que saiu e o que ainda está previsto.",
